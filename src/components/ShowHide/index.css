@@ -1,0 +1,58 @@
+/* Write your CSS here */
+.bg-container {
+  background-color: #fa7257;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+.card-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.heading {
+  color: #dd1264;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.names-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.name-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+.button {
+  background-color: #fc63a7;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.name {
+  background-color: #fddddb;
+  color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 15px 30px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
